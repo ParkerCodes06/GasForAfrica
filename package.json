@@ -1,0 +1,19 @@
+{
+  "name": "gas-for-africa",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "description": "Gas for Africa - Premium LPG Gas Supplier Website",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5"
+  },
+  "main": "vite.config.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

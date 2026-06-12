@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.vite/
+*.log
+.DS_Store
+Thumbs.db
+
+# Old static site files
+about.html
+contact.html
+products.html
+safety.html
+services.html
+css/
+js/
+*.txt
